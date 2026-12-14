@@ -38,3 +38,6 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Revision note: re-read the tiny holiday name and kept its wording,
+# because the small, specific celebration is what makes it feel real.
